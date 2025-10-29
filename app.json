@@ -1,0 +1,42 @@
+{
+  "id": "3f4c4b66-1f1a-4c5a-87a1-5d5a8a9f55e2",
+  "name": "Gestion Errores TBAI",
+  "publisher": "AREGALADO",
+  "version": "1.0.0.2",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  
+  "platform": "26.0.0.0",
+  "application": "26.3.0.0",
+  "runtime": "14.0",
+
+  "dependencies": [
+    {
+      "id": "ae9056cc-659b-4c91-a65d-2d0586345d05",
+      "name": "TBAI_GBS",
+      "publisher": "GESTALIA",
+      "version": "18.0.0.115"
+    }
+  ],
+
+
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50349
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  
+  "target": "Cloud"
+}
+
